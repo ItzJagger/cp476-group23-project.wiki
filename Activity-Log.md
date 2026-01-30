@@ -13,8 +13,8 @@ What was Discussed
 - Assign Certain aspects of the requirements to those who are suited best. The person who was chosen took the lead, and the others were there to help in reviewing. 
 
 What we decided on for the assignment for each developer for this Milestone:
-Jackson Blellock - Repository Setup, README, GitHub Projects KanBan, Wiki, Images for Wireframe, Description for Project Proposal 
-Muhammed Imran - User Stories, Wireframe descriptions, Feature lists & App concept, Scope, Page Routing
-Kayleigh Zelichowski - Data Planning, Graphic Design Lead, Team Plan Coordinater
+* Jackson Blellock - Repository Setup, README, GitHub Projects KanBan, Wiki, Images for Wireframe, Description for Project Proposal 
+* Muhammed Imran - User Stories, Wireframe descriptions, Feature lists & App concept, Scope, Page Routing
+* Kayleigh Zelichowski - Data Planning, Graphic Design Lead, Team Plan Coordinater
 
 
